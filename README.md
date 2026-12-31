@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--# Hi, I'm Aswathy 👋
+# Hi, I'm Aswathy 👋
 
 Computer Science graduate (B.Tech, 2026) | EC-Council Certified SOC Analyst (CSA) | CICSA
 Looking for entry-level SOC Analyst and IT support roles in the UAE.
